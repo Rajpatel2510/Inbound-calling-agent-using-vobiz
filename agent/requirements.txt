@@ -1,0 +1,9 @@
+livekit-agents
+python-dotenv
+openai
+langchain
+langchain-core
+langchain-openai
+livekit-plugins-openai
+livekit-agents[silero,turn-detector,openai]~=1.3 
+livekit-plugins-noise-cancellation~=0.2 
